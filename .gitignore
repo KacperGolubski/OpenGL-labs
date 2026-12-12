@@ -2,6 +2,9 @@
 .idea/
 *.iml
 
+# Lokalna biblioteka tekstur; zasoby scen znajdują się w folderach assets
+/128x128/
+
 # Katalogi kompilacji CMake / CLion (we wszystkich zadaniach)
 cmake-build-*/
 build/
